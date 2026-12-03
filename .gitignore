@@ -1,0 +1,7 @@
+# Microsoft Office temporary owner/lock files are not project documents.
+~$*
+
+# Operating-system folder metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini

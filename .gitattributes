@@ -1,0 +1,5 @@
+# Preserve the original bytes and recorded SHA-256 across computers.
+* -text
+*.png binary
+*.docx binary
+*.xlsx binary
